@@ -1,0 +1,11 @@
+{
+  "name": "com.unity.postprocessing",
+  "version": "1.0.4",
+  "displayName": "Post Processing",
+  "unity": "2017.1",
+  "unityRelease": "19f1",
+  "description": "Post-processing stack with image effects for Unity cameras.",
+  "dependencies": {
+    "com.unity.modules.physics": "1.0.0"
+  }
+}
